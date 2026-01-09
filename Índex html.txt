@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto de Intervenção – Desenvolvimento de Talentos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            color: #2c2c2c;
+        }
+
+        header {
+            background-color: #263238;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #37474f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 35px 25px;
+            border-radius: 6px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #263238;
+        }
+
+        p, li {
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        table th, table td {
+            border: 1px solid #bbb;
+            padding: 8px;
+            text-align: center;
+        }
+
+        table th {
+            background-color: #455a64;
+            color: white;
+        }
+
+        footer {
+            background-color: #263238;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Projeto de Intervenção Comunitária</h1>
+    <p>Desenvolvimento de talentos em contextos sociais desfavorecidos</p>
+</header>
+
+<nav>
+    <a href="#enquadramento">Enquadramento</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#publico">Público-alvo</a>
+    <a href="#atividades">Atividades</a>
+    <a href="#cronograma">Cronograma</a>
+    <a href="#equipa">Equipa</a>
+</nav>
+
+<section id="enquadramento">
+    <h2>Enquadramento do Projeto</h2>
+    <p>
+        O presente projeto de intervenção tem como tema a criação de oportunidades
+        de desenvolvimento dentro de bairros periféricos. Surge da necessidade de
+        promover a inclusão social e o desenvolvimento pessoal de crianças e jovens
+        que vivem em contextos problemáticos e socialmente desfavorecidos.
+    </p>
+</section>
+
+<section id="objetivos">
+    <h2>Objetivos</h2>
+    <p><strong>Objetivo Geral:</strong></p>
+    <p>
+        Promover o potencial de crianças e jovens inseridos em contextos problemáticos
+        e desfavorecidos.
+    </p>
+
+    <p><strong>Objetivos Específicos:</strong></p>
+    <ul>
+        <li>Estimular as capacidades e talentos da comunidade juvenil e infantil;</li>
+        <li>Divulgar o potencial existente dentro da comunidade através de plataformas digitais.</li>
+    </ul>
+</section>
+
+<section id="publico">
+    <h2>Público-alvo e Contexto de Aplicação</h2>
+    <p>
+        O projeto destina-se a crianças e jovens com idades compreendidas entre os 5 e
+        os 25 anos, inseridos em bairros periféricos. A intervenção será desenvolvida
+        no âmbito de uma associação de intervenção social.
+    </p>
+</section>
+
+<section id="atividades">
+    <h2>Atividades a Desenvolver</h2>
+    <ul>
+        <li>Atividades desportivas (futebol, voleibol e basquetebol);</li>
+        <li>Atividades artísticas: dança, canto, teatro, teatro musical e oratória;</li>
+        <li>Desenvolvimento de competências tecnológicas e literacia digital;</li>
+        <li>Promoção do voluntariado e da participação comunitária.</li>
+    </ul>
+</section>
+
+<section id="cronograma">
+    <h2>Cronograma de Atividades</h2>
+
+    <table>
+        <tr>
+            <th>Dia</th>
+            <th>Atividade</th>
+            <th>Horário</th>
+        </tr>
+
+        <tr>
+            <td rowspan="3">Segunda-feira</td>
+            <td>Futebol</td>
+            <td>15h – 16h</td>
+        </tr>
+        <tr>
+            <td>Voleibol</td>
+            <td>16h – 17h</td>
+        </tr>
+        <tr>
+            <td>Basquetebol</td>
+            <td>17h – 18h</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3">Terça-feira</td>
+            <td>Teatro infantil</td>
+            <td>14h – 15h30</td>
+        </tr>
+        <tr>
+            <td>Teatro juvenil</td>
+            <td>15h45 – 16h45</td>
+        </tr>
+        <tr>
+            <td>Teatro musical</td>
+            <td>17h – 18h</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Quarta-feira</td>
+            <td>Dança Ballet</td>
+            <td>14h30 – 16h</td>
+        </tr>
+        <tr>
+            <td>Dança Hip-Hop</td>
+            <td>16h15 – 17h15</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Quinta-feira</td>
+            <td>Canto – aprendizagem</td>
+            <td>15h – 16h15</td>
+        </tr>
+        <tr>
+            <td>Preparação para o musical</td>
+            <td>16h30 – 18h</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Sexta-feira</td>
+            <td>Tecnologias – Introdução ao Microsoft</td>
+            <td>15h – 17h</td>
+        </tr>
+        <tr>
+            <td>Prevenção de perigos da internet</td>
+            <td>17h15 – 18h15</td>
+        </tr>
+
+        <tr>
+            <td>Sábado</td>
+            <td>Voluntariado</td>
+            <td>10h – 18h</td>
+        </tr>
+    </table>
+</section>
+
+<section id="equipa">
+    <h2>Equipa Responsável</h2>
+    <p>
+        Ana Rita Fortes<br>
+        Rui Raimundo<br>
+        Nihara Roque<br>
+        Beatriz Lesto
+    </p>
+</section>
+
+<footer>
+    <p>Trabalho Académico – Projeto de Intervenção Comunitária</p>
+</footer>
+
+</body>
+</html>
